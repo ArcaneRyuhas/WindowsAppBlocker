@@ -1,0 +1,22 @@
+[
+  {
+    "Name": "steam.exe",
+    "StartHour": 9,
+    "EndHour": 18
+  },
+  {
+    "Name": "pathologic.exe",
+    "StartHour": 9,
+    "EndHour": 18
+  },
+  {
+    "Name": "discord.exe",
+    "StartHour": 10,
+    "EndHour": 15
+  },
+  {
+    "Name": "chrome.exe",
+    "StartHour": 13,
+    "EndHour": 14
+  }
+]
